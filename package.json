@@ -1,0 +1,14 @@
+{
+  "name": "lunar-calendar-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Convert Gregorian dates to the Chinese lunar calendar (static web app).",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "verify": "node scripts/verify.js"
+  },
+  "devDependencies": {
+    "lunar-javascript": "^1.7.3"
+  },
+  "license": "MIT"
+}
