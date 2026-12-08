@@ -145,4 +145,17 @@
   $('lm').value = lt.month + (lt.isLeapMonth ? 'L' : '');
   fillDays();
   $('ld').value = lt.day;
+
+  // Installable app: offline cache and the Android/desktop install button
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+  }
+  var installEvt = null;
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); installEvt = e; $('install').hidden = false; });
+  window.addEventListener('appinstalled', function () { $('install').hidden = true; });
+  $('install').addEventListener('click', function () {
+    if (!installEvt) return;
+    installEvt.prompt();
+    installEvt.userChoice.finally(function () { installEvt = null; $('install').hidden = true; });
+  });
 })();

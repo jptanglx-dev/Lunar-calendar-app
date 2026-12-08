@@ -13,7 +13,10 @@ header { padding-top: 28px; }
 h1 { margin: 0; font-size: 1.7rem; color: var(--red); }
 h2 { margin: 0 0 12px; font-size: 1.1rem; }
 .zh { font-weight: 400; color: var(--muted); margin-left: .3em; }
-.sub { margin: 4px 0 20px; color: var(--muted); }
+.sub { margin: 4px 0 20px; color: var(--muted); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+#install { background: var(--red); color: #fff; border-color: var(--red); padding: 6px 12px; }
+#install[hidden] { display: none; }
+body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin-bottom: 18px; }
 .controls { display: flex; gap: 8px; align-items: center; }
 .controls.wrap { flex-wrap: wrap; }

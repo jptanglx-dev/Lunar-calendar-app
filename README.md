@@ -14,6 +14,16 @@ For each date it shows:
 It also has a month view with lunar days under each date, and a reverse converter (lunar date to Gregorian), which is handy for lunar birthdays.
 Any date can be linked directly, e.g. `index.html#2026-02-17`.
 
+## Install it as an app
+
+The site is an installable web app (PWA) and works offline after the first visit.
+
+- **iPhone / iPad (Safari):** tap Share → *Add to Home Screen*.
+- **Android (Chrome):** tap the *Install app* button on the page, or menu → *Install app*.
+- **Desktop (Chrome / Edge):** click the install icon in the address bar.
+
+When you change any app file, bump `VERSION` in `sw.js` so installed copies pick up the update.
+
 ## How it works
 
 `js/lunar.js` holds one compact 28-bit word per lunar year (1899–2100): the Gregorian date of Chinese New Year, the leap month, and which months have 30 days. Conversion is simple date arithmetic, so the app has no dependencies and works offline.

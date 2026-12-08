@@ -1,0 +1,19 @@
+{
+  "name": "Chinese Lunar Calendar · 农历转换",
+  "short_name": "农历 Lunar",
+  "description": "Convert Gregorian dates to the Chinese lunar calendar (1900–2100), with leap months, stem-branch year and day, zodiac and festivals.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#faf7f2",
+  "theme_color": "#b3261e",
+  "lang": "en",
+  "categories": ["utilities", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
